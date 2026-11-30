@@ -54,7 +54,7 @@ A Swin-UNet with ELA input was also attempted but produced NaN outputs under mix
 
 ## Fixes compared with the original code
 
-The original notebooks (in [`legacy/`](legacy/)) reported only Dice/IoU on forged images. Corrected here:
+The original notebooks (in [`Legacy/`](Legacy/)) reported only Dice/IoU on forged images. Corrected here:
 
 - **Masks matched by order, not name.** Forged images and masks were paired by `os.listdir` order, which is arbitrary; they are now matched by file name.
 - **Forged-only test set.** The image list was ordered authentic-then-forged and split by position, so the test set contained no authentic images.
@@ -78,7 +78,7 @@ The original notebooks also tried CAT-Net and MicroSegNet, both medical-imaging 
 ├── notebooks/
 │   └── train_and_evaluate.ipynb   runs all experiments on Google Colab
 ├── results/            test scores, training logs and example predictions
-└── legacy/             original notebooks and code, unchanged
+└── Legacy/             original notebooks and code, unchanged
 ```
 
 ## How to run
