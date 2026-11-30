@@ -99,6 +99,3 @@ Each experiment takes about 1.5 hours on a T4.
 ## Credits
 
 Team project by **Gunal Karthikeyan Saravanan** and **Hyeonwook Kim**.
-
-- Original model code and training notebooks (in `legacy/`): Hyeonwook Kim
-- Corrected data pipeline, evaluation, ELA, Swin-UNet and experiments (`src/`, `notebooks/`, `results/`): Gunal Karthikeyan Saravanan
